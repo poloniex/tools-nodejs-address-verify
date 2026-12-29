@@ -53,5 +53,7 @@ export const DETAIL_KEY_MAPPING = {
   'USDS-ERC20': 'ETH',
   'USDS-sUSDS': 'ETH',
   'USDS-spUSDS': 'ETH',
+  'TRX-BEP20': 'BSC',
+  'TRX-Base': 'Base',
   'sTRX': 'TRX'
 }
